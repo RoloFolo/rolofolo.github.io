@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aetherlock Vanguard</title>
+<meta name="description" content="Aetherlock Vanguard: a steampunk hex tactics game in your browser for 2 to 6 players. Plan in secret, resolve together. A co-op project by Naberius Games and MonkeyRebels.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aetherlock Vanguard">
+<meta property="og:description" content="A steampunk hex tactics game in your browser for 2 to 6 players. Made by Naberius Games and MonkeyRebels.">
+<meta property="og:url" content="https://naberiusgames.com/aetherlock-vanguard/">
+<meta property="og:image" content="https://naberiusgames.com/aetherlock-vanguard/feature.jpg">
+<link rel="icon" href="/assets/naberius-mark-mini-zwavel.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  /* The game page: the key art, one round as a film, and the painted heroes and mechs. */
+  .banner, .film video { width: 100%; height: auto; display: block; border-radius: 6px; border: 1px solid #2c2634; }
+  .film { margin: 0; display: grid; gap: 10px; }
+  .film figcaption { font: 500 0.72rem/1.4 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+  .section h2 { font-size: clamp(1.7rem, 4vw, 2.2rem); }
+  .steps { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 12px; }
+  .steps li { background: var(--raised); border: 1px solid #241f2b; border-radius: 6px; padding: 16px 18px; display: grid; gap: 4px; align-content: start; }
+  .heroes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .heroes article { background: var(--raised); border: 1px solid #241f2b; border-radius: 6px; overflow: hidden; }
+  .heroes img { width: 100%; height: auto; display: block; }
+  .heroes article > div { padding: 14px 16px 16px; display: grid; gap: 4px; }
+  .heroes span { font: 500 0.72rem/1.4 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+  .heroes h3 { margin: 0; font: 600 1.1rem/1.3 var(--sans); }
+  .heroes p { color: var(--muted); font-size: 0.97rem; line-height: 1.5; }
+  .units { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; }
+  .units figure { margin: 0; display: grid; gap: 8px; align-content: start; justify-items: center; text-align: center; }
+  .units img { width: min(100%, 200px); height: auto; display: block; }
+  .units.small img { width: min(100%, 150px); }
+  .units figcaption { color: var(--muted); font-size: 0.97rem; line-height: 1.45; }
+  .units strong { display: block; color: var(--bot); font-weight: 600; }
+  @media (min-width: 640px) { .heroes, .units { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a href="/" aria-label="Naberius Games home"><img src="/assets/naberius-lockup-bot.svg" alt="Naberius Games"></a>
+    <nav aria-label="Main">
+      <a href="/">Studio</a>
+      <a href="/implegion/">ImpLegion</a>
+      <a href="/gloryfield/">Gloryfield</a>
+      <a href="/stacking-mad/">Stacking Mad</a>
+      <a href="/dogger-derby/">Dogger Derby</a>
+      <a href="/aetherlock-vanguard/" aria-current="page">Aetherlock</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <img class="banner" src="/aetherlock-vanguard/feature.jpg" alt="The Aetherlock Vanguard logo over a desert with a brass factory and an airship" width="1024" height="500">
+    <div class="stack" style="gap: 8px">
+      <h1>Aetherlock Vanguard</h1>
+      <p class="label">Browser · 2 to 6 players · In development</p>
+    </div>
+    <p class="lead">A steampunk tactics game on a hex board. You lead a hero and a squad of steam-powered mechs. Everyone plans in secret, at the same time. Then all plans play out at once, and you find out who saw you coming.</p>
+    <div class="row">
+      <a class="button" href="https://aetherlock.monkeyrebels.com/" rel="noopener">Play in your browser</a>
+    </div>
+    <p class="muted">Free, without an account. A co-op project by Naberius Games and <a href="https://monkeyrebels.com/" rel="noopener">MonkeyRebels</a>.</p>
+  </section>
+
+  <section class="stack section" aria-labelledby="round">
+    <h2 id="round">One round, all plans at once</h2>
+    <figure class="film">
+      <video src="/aetherlock-vanguard/gameplay.mp4" poster="/aetherlock-vanguard/gameplay.jpg" width="960" height="540" controls muted loop playsinline preload="none" aria-label="One round of Aetherlock Vanguard playing out on the hex board"></video>
+      <figcaption>Gameplay, without sound</figcaption>
+    </figure>
+    <ol class="steps">
+      <li><strong>Plan in secret</strong><span class="muted">Move your units, pick targets and spend your steam on cards. Nobody sees your orders.</span></li>
+      <li><strong>Watch it collide</strong><span class="muted">Every plan runs at the same moment. The enemy you aimed at may have stepped away.</span></li>
+      <li><strong>Score for ten rounds</strong><span class="muted">Destroy units and grab coins. A defeated hero comes back, so nobody has to sit out.</span></li>
+    </ol>
+  </section>
+
+  <section class="stack section" aria-labelledby="heroes">
+    <h2 id="heroes">Six heroes</h2>
+    <p>Each one plays differently, with a power of their own and a card no other hero can use.</p>
+    <div class="heroes">
+      <article><img src="/aetherlock-vanguard/heroes/ren.jpg" alt="A dark-haired swordsman in a teal coat with a steam-powered sabre" width="480" height="720" loading="lazy"><div><span>Duelist</span><h3>Ren Kogane</h3><p>The duel is his. His own attack hits other heroes harder.</p></div></article>
+      <article><img src="/aetherlock-vanguard/heroes/mira.jpg" alt="A mechanic in yellow work trousers with a giant steam wrench on her shoulder" width="480" height="720" loading="lazy"><div><span>Mechanic</span><h3>Mira Bolt</h3><p>Mechs right next to her run overclocked and hit harder.</p></div></article>
+      <article><img src="/aetherlock-vanguard/heroes/gunhild.jpg" alt="An artillerist in a long red coat with a brass cannon on her shoulder" width="480" height="720" loading="lazy"><div><span>Artillerist</span><h3>Gunhild Brass</h3><p>Mechs near her shoot one hex further.</p></div></article>
+      <article><img src="/aetherlock-vanguard/heroes/magnus.jpg" alt="A huge brawler with a brass steam fist and blue trousers" width="480" height="720" loading="lazy"><div><span>Brawler</span><h3>Magnus Anvil</h3><p>Iron Hide: every normal attack hurts him less.</p></div></article>
+      <article><img src="/aetherlock-vanguard/heroes/corvin.jpg" alt="A saboteur in a purple coat with a case full of glowing coils" width="480" height="720" loading="lazy"><div><span>Saboteur</span><h3>Corvin Hale</h3><p>Static Field: enemy mechs near him shoot less far.</p></div></article>
+      <article><img src="/aetherlock-vanguard/heroes/ilse.jpg" alt="An airship captain with a red braid, a green coat and a grappling hook" width="480" height="720" loading="lazy"><div><span>Captain</span><h3>Ilse Vantgard</h3><p>Tow Line: once per round she pulls one of her own units to her side.</p></div></article>
+    </div>
+  </section>
+
+  <section class="stack section" aria-labelledby="mechs">
+    <h2 id="mechs">Six mechs</h2>
+    <p>Play a mech card and it joins your hero on the board. You can lead up to five at once.</p>
+    <div class="units">
+      <figure><img src="/aetherlock-vanguard/mechs/steamhand.webp" alt="" width="400" height="400" loading="lazy"><figcaption><strong>Steamhand</strong>The all-rounder</figcaption></figure>
+      <figure><img src="/aetherlock-vanguard/mechs/boilerhulk.webp" alt="" width="400" height="400" loading="lazy"><figcaption><strong>Boilerhulk</strong>Heavy and hard to stop</figcaption></figure>
+      <figure><img src="/aetherlock-vanguard/mechs/sparkrunner.webp" alt="" width="400" height="400" loading="lazy"><figcaption><strong>Sparkrunner</strong>Cheap and fast</figcaption></figure>
+      <figure><img src="/aetherlock-vanguard/mechs/boltspitter.webp" alt="" width="400" height="400" loading="lazy"><figcaption><strong>Boltspitter</strong>Shoots from a distance</figcaption></figure>
+      <figure><img src="/aetherlock-vanguard/mechs/aegis-frame.webp" alt="" width="400" height="400" loading="lazy"><figcaption><strong>Aegis Frame</strong>Shields the units beside it</figcaption></figure>
+      <figure><img src="/aetherlock-vanguard/mechs/coilgun-walker.webp" alt="" width="400" height="400" loading="lazy"><figcaption><strong>Coilgun Walker</strong>Longest range, thinnest armour</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="stack section" aria-labelledby="factions">
+    <h2 id="factions">Six factions</h2>
+    <p>Every hero leads a faction, and every faction builds its mechs its own way. This is the Boilerhulk, six times.</p>
+    <div class="units small">
+      <figure><img src="/aetherlock-vanguard/factions/lantern-ronin.webp" alt="The Temple Bell, the Boilerhulk of the Lantern Ronin" width="256" height="256" loading="lazy"><figcaption><strong>Lantern Ronin</strong>One light, one strike.</figcaption></figure>
+      <figure><img src="/aetherlock-vanguard/factions/boltworks-guild.webp" alt="The Scrap Hauler, the Boilerhulk of the Boltworks Guild" width="256" height="256" loading="lazy"><figcaption><strong>Boltworks Guild</strong>If it's broken, it's ours.</figcaption></figure>
+      <figure><img src="/aetherlock-vanguard/factions/brasshold-battery.webp" alt="The Siege Kettle, the Boilerhulk of the Brasshold Battery" width="256" height="256" loading="lazy"><figcaption><strong>Brasshold Battery</strong>Hold the wall. Load the guns.</figcaption></figure>
+      <figure><img src="/aetherlock-vanguard/factions/anvil-foundry-union.webp" alt="The Ironmonger, the Boilerhulk of the Anvil Foundry Union" width="256" height="256" loading="lazy"><figcaption><strong>Anvil Foundry Union</strong>We dig deep and hit hard.</figcaption></figure>
+      <figure><img src="/aetherlock-vanguard/factions/static-choir.webp" alt="The Dynamo, the Boilerhulk of the Static Choir" width="256" height="256" loading="lazy"><figcaption><strong>Static Choir</strong>Silence is a weapon.</figcaption></figure>
+      <figure><img src="/aetherlock-vanguard/factions/skyward-charter.webp" alt="The Ballast, the Boilerhulk of the Skyward Charter" width="256" height="256" loading="lazy"><figcaption><strong>Skyward Charter</strong>All hands on deck.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="stack section" aria-labelledby="play">
+    <h2 id="play">Start a match</h2>
+    <p>Enter a name, create a room and share the code with your friends. Nobody around? Fill the seats with bots.</p>
+    <div class="row">
+      <a class="button" href="https://aetherlock.monkeyrebels.com/" rel="noopener">Play in your browser</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Naberius Games and MonkeyRebels</p>
+    <p><a href="/">Naberius Games</a> · <a href="https://monkeyrebels.com/" rel="noopener">MonkeyRebels</a> · <a href="https://www.youtube.com/@NaberiusGames" rel="noopener">YouTube</a></p>
+  </div>
+</footer>
+</body>
+</html>

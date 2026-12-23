@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dogger Derby</title>
+<meta name="description" content="Dogger Derby: the North Sea is gone, the shipwrecks are not. A tactical derby for two to four salvage companies on the dry seabed. In development at Naberius Games.">
+<link rel="icon" href="/assets/naberius-mark-mini-zwavel.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  /* The announcement page: key art with the logo, screenshots, the five flags and the artwork. */
+  .banner { width: 100%; height: auto; display: block; border-radius: 6px; border: 1px solid #2c2634; }
+  .logo { margin: 0; line-height: 0; }
+  .logo img { width: min(100%, 460px); height: auto; display: block; }
+  .icon-title img { width: 56px; height: 56px; border-radius: 50%; }
+  .shots { display: flex; gap: 14px; overflow-x: auto; padding-bottom: 10px; scroll-snap-type: x mandatory; }
+  .shots figure { margin: 0; flex: 0 0 auto; width: min(82vw, 520px); scroll-snap-align: start; display: grid; gap: 8px; align-content: start; }
+  .shots img { width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; border-radius: 6px; border: 1px solid #2c2634; display: block; }
+  figcaption { font: 500 0.72rem/1.4 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+  .feature { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; align-items: center; }
+  @media (min-width: 720px) { .feature { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); } .feature.flip { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); } .feature.flip > img { order: -1; } }
+  .feature > img { width: 100%; height: auto; border-radius: 6px; border: 1px solid #2c2634; display: block; }
+  .feature .stack { gap: 10px; }
+  .feature h2 { font-size: clamp(1.7rem, 4vw, 2.2rem); }
+  .flags { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 12px; }
+  .flags div { background: var(--raised); border: 1px solid #241f2b; border-radius: 6px; padding: 18px 16px; display: grid; gap: 4px; align-content: start; }
+  .flags img { width: 108px; height: auto; margin-bottom: 8px; }
+  .flags strong { font-weight: 600; }
+  .flags span { color: var(--muted); font-size: 0.95rem; }
+  .art { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  @media (min-width: 720px) { .art { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .art figure { margin: 0; display: grid; gap: 8px; align-content: start; }
+  .art img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 6px; border: 1px solid #2c2634; display: block; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a href="/" aria-label="Naberius Games home"><img src="/assets/naberius-lockup-bot.svg" alt="Naberius Games"></a>
+    <nav aria-label="Main">
+      <a href="/">Studio</a>
+      <a href="/implegion/">ImpLegion</a>
+      <a href="/gloryfield/">Gloryfield</a>
+      <a href="/stacking-mad/">Stacking Mad</a>
+      <a href="/dogger-derby/" aria-current="page">Dogger Derby</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1 class="logo"><img src="/dogger-derby/logo.png" alt="Dogger Derby" width="760" height="647"></h1>
+    <div class="icon-title">
+      <img src="/dogger-derby/icon.png" alt="" width="256" height="256">
+      <p class="label">New title · In development</p>
+    </div>
+    <p class="lead">The North Sea is gone. The shipwrecks are not. Salvage companies drive out over the dry seabed in machines that are half boat, half truck, and argue over who found what first. When arguing fails, they settle it with a derby.</p>
+    <img class="banner" src="/dogger-derby/art/keyart.jpg" alt="Key art: a rusted tugboat on six truck wheels ploughs through the mud of the drained North Sea, two more boats on wheels behind it" width="1536" height="864">
+  </section>
+
+  <section class="stack" aria-labelledby="shots-title">
+    <p class="label" id="shots-title">Screenshots from the current build</p>
+    <div class="shots" role="list" tabindex="0" aria-labelledby="shots-title">
+      <figure role="listitem"><img src="/dogger-derby/shots/mine.jpg" alt="A vehicle drives over a mine, smoke and fire along the starting grid" width="1200" height="600" loading="lazy"><figcaption>Somebody dropped a mine</figcaption></figure>
+      <figure role="listitem"><img src="/dogger-derby/shots/wrecked.jpg" alt="A vehicle blows up at the finish line while the others drive on" width="1200" height="600" loading="lazy"><figcaption>One fewer in the queue</figcaption></figure>
+      <figure role="listitem"><img src="/dogger-derby/shots/crash.jpg" alt="Boats on wheels collide at the start of a race, next to a red lightship with bunting" width="1200" height="600" loading="lazy"><figcaption>The start of a Wreck Race</figcaption></figure>
+      <figure role="listitem"><img src="/dogger-derby/shots/lineup.jpg" alt="The line-up before a race: four companies with their flags and vehicles" width="1200" height="600" loading="lazy"><figcaption>The line-up</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="feature" aria-labelledby="f-plan">
+    <div class="stack">
+      <p class="label">The derby</p>
+      <h2 id="f-plan">Plan in secret, then watch it go wrong</h2>
+      <p>Two to four companies give their orders at the same time. How fast, how sharp, ram or give way. Then the fastest drives first, and the plans meet each other. Take a corner too hard and you spin out, or roll over. The fan in front of your vehicle shows the risk before you take it.</p>
+    </div>
+    <img src="/dogger-derby/shots/plan.jpg" alt="Planning a turn: the steering fan in front of a red tug, green for safe and red for reckless" width="1280" height="720" loading="lazy">
+  </section>
+
+  <section class="feature flip" aria-labelledby="f-tools">
+    <div class="stack">
+      <p class="label">The gear</p>
+      <h2 id="f-tools">Tools, not arms</h2>
+      <p>The Harbour Board only allows working gear. So you bring a harpoon winch, a rivet gun, firepots and an anchor mine, and use them wrongly. Wrecks come back, crews climb out swearing, and the Harbour Master writes down who won.</p>
+    </div>
+    <img src="/dogger-derby/shots/shot.jpg" alt="A yellow boat on wheels fires across the starting grid between burning wrecks" width="1280" height="555" loading="lazy">
+  </section>
+
+  <section class="stack" aria-labelledby="f-flags">
+    <p class="label">The companies</p>
+    <h2 id="f-flags">Five flags, one seabed</h2>
+    <div class="flags">
+      <div><img src="/dogger-derby/flags/towage.png" alt="" width="252" height="172" loading="lazy"><strong>The Towage</strong><span>We'll take it from here.</span></div>
+      <div><img src="/dogger-derby/flags/corsairs.png" alt="" width="252" height="172" loading="lazy"><strong>The Kelp Corsairs</strong><span>Already gone.</span></div>
+      <div><img src="/dogger-derby/flags/pilotage.png" alt="" width="252" height="172" loading="lazy"><strong>The Pilotage</strong><span>By the marks.</span></div>
+      <div><img src="/dogger-derby/flags/strandfinders.png" alt="" width="252" height="172" loading="lazy"><strong>The Strandfinders</strong><span>Finders. Keepers.</span></div>
+      <div><img src="/dogger-derby/flags/brethren.png" alt="" width="252" height="172" loading="lazy"><strong>The Flare Brethren</strong><span>Keep it lit.</span></div>
+    </div>
+  </section>
+
+  <section class="stack" aria-labelledby="art-title">
+    <p class="label" id="art-title">Artwork</p>
+    <div class="art">
+      <figure><img src="/dogger-derby/art/field.jpg" alt="Concept art of the seabed from above: mud, tyre tracks, a stranded trawler and a rusted buoy" width="1280" height="853" loading="lazy"><figcaption>The seabed</figcaption></figure>
+      <figure><img src="/dogger-derby/art/garage.jpg" alt="Early sketch of a yard: a truck with a wheelhouse on the lift, a sea chart and a kettle on the workbench" width="1280" height="720" loading="lazy"><figcaption>Early sketch: the yard</figcaption></figure>
+      <figure><img src="/dogger-derby/art/crew.jpg" alt="Early sketch of a salvage crew of five in front of their red boat truck" width="1280" height="853" loading="lazy"><figcaption>Early sketch: the crew</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="stack" aria-labelledby="now">
+    <p class="label" id="now">Where it stands</p>
+    <div class="facts">
+      <div><strong>Two kinds of derby</strong><span class="muted">Wreck Claim: most tonnage wrecked wins. Wreck Race: one lap through the buoys, in order.</span></div>
+      <div><strong>Solo or online</strong><span class="muted">Against bots, or against up to three others with a room code.</span></div>
+      <div><strong>Still being built</strong><span class="muted">Everything on this page can change. There is no release date yet.</span></div>
+    </div>
+    <p>We will show more when there is more to show. Follow along on <a href="https://www.youtube.com/@NaberiusGames" rel="noopener">YouTube</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Naberius Games</p>
+    <p><a href="/">Naberius Games</a> · <a href="https://www.youtube.com/@NaberiusGames" rel="noopener">YouTube</a></p>
+  </div>
+</footer>
+</body>
+</html>
